@@ -19,7 +19,7 @@
     "node": ">=24"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "2.0.0",
+    "@modelcontextprotocol/server": "2.3.0",
     "agents": "0.24.0",
     "zod": "^4.6.5"
   },
