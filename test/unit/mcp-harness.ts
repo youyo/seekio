@@ -6,8 +6,7 @@ import type { ImageCropper } from "../../src/video/image";
 import { FakeVideoBackend } from "./fake-backend";
 
 export type Content =
-  | { type: "text"; text: string }
-  | { type: "image"; data: string; mimeType: string };
+  { type: "text"; text: string } | { type: "image"; data: string; mimeType: string };
 
 export type ListedTool = {
   name: string;

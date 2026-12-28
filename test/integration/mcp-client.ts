@@ -1,8 +1,7 @@
 /** Minimal Streamable HTTP MCP client for integration tests (no client SDK dependency). */
 
 export type Content =
-  | { type: "text"; text: string }
-  | { type: "image"; data: string; mimeType: string };
+  { type: "text"; text: string } | { type: "image"; data: string; mimeType: string };
 
 export type ToolResult = { content: Content[]; isError?: boolean };
 
