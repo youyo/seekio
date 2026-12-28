@@ -20,12 +20,7 @@ export type Upload = {
 };
 
 export type VideoStatus =
-  | "pendingupload"
-  | "downloading"
-  | "queued"
-  | "inprogress"
-  | "ready"
-  | "error";
+  "pendingupload" | "downloading" | "queued" | "inprogress" | "ready" | "error";
 
 export type VideoInfo = {
   id: string;
